@@ -1,31 +1,32 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2774AE,100:FFD100&height=180&section=header&text=Wei%20Han&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Wei Han" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2774AE,100:FFD100&height=110&section=header" width="100%" alt="" />
 
 ## Hi, I'm Wei Han <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="25px" alt="wave" />
 
 ### Computer Engineering @ UCLA · Software Engineer (Full-Stack, Infra, DevOps)
 
-I enjoy leveraging software to build communities and improve lives, and I'm always looking for something new to learn.
+Building practical software, reliable infrastructure, and tools to help people.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-chuaweihan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chuaweihan/)
-[![Website](https://img.shields.io/badge/Website-cweihan01.github.io-2774AE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cweihan01.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chuaweihan/)
+[![Website](https://img.shields.io/badge/Website-2774AE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cweihan01.github.io/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chuaweihan0101@gmail.com)
 
-📬 Open to Software Engineering new grad roles (July 2027 start). Reach out at [chuaweihan0101@gmail.com](mailto:chuaweihan0101@gmail.com)
+📬 Open to Software Engineering new grad roles (July 2027 start). Reach out at [chuaweihan0101@gmail.com](mailto:chuaweihan0101@gmail.com)!
 
 </div>
 
 ## 🧭 About Me
 
-I'm a Computer Engineering senior at UCLA with a passion for using code to support communities and solve real operational bottlenecks. Alongside internship experiences across full-stack product engineering and infrastructure automation, I've spearheaded engineering projects for community nonprofits, explored sensor fusion in robotics research, and facilitated C++ sessions as a Peer Learning Facilitator.
+I enjoy using code to build products for communities, create smoother user experiences, and reduce operational friction. My experience spans software engineering internships in full-stack product engineering and infrastructure automation. Beyond that, I've spearheaded nonprofit engineering projects, explored robotics sensor fusion, and facilitated C++ sessions as a Peer Learning Facilitator.
 
-🎓 B.S. Computer Engineering (Data Science Engineering minor) at **UCLA**
-💼 Previous Software Engineer Intern @ **Salesforce** (Terraform & HashiCorp Vault tooling in Go/Python)
-💼 Previous Software Engineer Intern @ **Commure** (EHR workflows, React/TypeScript, FastAPI & PostgreSQL)
-🛠️ Current Software Engineer Intern @ **Develop for Good** (React Native & Firebase)
-🌱 Currently learning more about distributed systems and infrastructure
-📍 Los Angeles, CA
+- 🎓 B.S. Computer Engineering (Data Science Engineering minor) at **UCLA** (expected June 2027)
+- 🔵 Previous Software Engineer Intern @ **Salesforce** (Terraform & HashiCorp Vault tooling in Go/Python)
+- 🏥 Previous Software Engineer Intern @ **Commure** (EHR workflows, React/TypeScript, FastAPI & PostgreSQL)
+- 💻 Current Software Engineer @ **Develop for Good** (Firebase & React Native)
+- 🌱 Currently learning more about distributed systems and infrastructure
+- 📍 Los Angeles, CA
+- 📷 Outside of work, you'll catch me trying new coffee spots, picking up pastries, or playing Ultimate Frisbee!
 
 ## 🛠 Tech Stack
 
@@ -117,4 +118,4 @@ I'm a Computer Engineering senior at UCLA with a passion for using code to suppo
   <img src="https://visitor-badge.laobi.icu/badge?page_id=cweihan01.cweihan01" alt="visitor count" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD100,100:2774AE&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD100,100:2774AE&height=80&section=footer" width="100%" alt="" />
