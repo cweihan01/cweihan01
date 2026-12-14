@@ -30,50 +30,78 @@ I enjoy using code to build products for communities, create smoother user exper
 
 ## 🛠 Tech Stack
 
-- 💻 **Languages** &nbsp;
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=cplusplus)
-  ![C](https://img.shields.io/badge/-C-333333?style=flat&logo=c)
-  ![Go](https://img.shields.io/badge/-Go-333333?style=flat&logo=go)
-  ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=openjdk)
-  ![SQL](https://img.shields.io/badge/-SQL-333333?style=flat&logo=postgresql)
-- 🌐 **Frontend** &nbsp;
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  ![React Native](https://img.shields.io/badge/-React%20Native-333333?style=flat&logo=react)
-  ![Next.js](https://img.shields.io/badge/-Next.js-333333?style=flat&logo=nextdotjs)
-  ![Vue.js](https://img.shields.io/badge/-Vue.js-333333?style=flat&logo=vuedotjs)
-  ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-333333?style=flat&logo=tailwindcss)
-  ![TanStack Query](https://img.shields.io/badge/-TanStack%20Query-333333?style=flat&logo=reactquery)
-- ⚙️ **Backend** &nbsp;
-  ![FastAPI](https://img.shields.io/badge/-FastAPI-333333?style=flat&logo=fastapi)
-  ![Flask](https://img.shields.io/badge/-Flask-333333?style=flat&logo=flask)
-  ![Django](https://img.shields.io/badge/-Django-333333?style=flat&logo=django)
-  ![Express.js](https://img.shields.io/badge/-Express.js-333333?style=flat&logo=express)
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=nodedotjs)
-- 🗄️ **Databases** &nbsp;
-  ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb)
-  ![DynamoDB](https://img.shields.io/badge/-DynamoDB-333333?style=flat&logo=amazondynamodb)
-  ![Firebase](https://img.shields.io/badge/-Firebase-333333?style=flat&logo=firebase)
-  ![Redis](https://img.shields.io/badge/-Redis-333333?style=flat&logo=redis)
-- 📊 **Data/ML** &nbsp;
-  ![pandas](https://img.shields.io/badge/-pandas-333333?style=flat&logo=pandas)
-  ![NumPy](https://img.shields.io/badge/-NumPy-333333?style=flat&logo=numpy)
-  ![PyTorch](https://img.shields.io/badge/-PyTorch-333333?style=flat&logo=pytorch)
-  ![TensorFlow](https://img.shields.io/badge/-TensorFlow-333333?style=flat&logo=tensorflow)
-- 🔧 **Infrastructure** &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
-  ![Kubernetes](https://img.shields.io/badge/-Kubernetes-333333?style=flat&logo=kubernetes)
-  ![Linux](https://img.shields.io/badge/-Linux-333333?style=flat&logo=linux)
-  ![AWS](https://img.shields.io/badge/-AWS-333333?style=flat&logo=amazonwebservices)
-  ![GCP](https://img.shields.io/badge/-GCP-333333?style=flat&logo=googlecloud)
-  ![Terraform](https://img.shields.io/badge/-Terraform-333333?style=flat&logo=terraform)
-  ![Vault](https://img.shields.io/badge/-Vault-333333?style=flat&logo=vault)
-  ![Ansible](https://img.shields.io/badge/-Ansible-333333?style=flat&logo=ansible)
+<table>
+  <tbody>
+    <tr>
+      <td><b>💻 Languages</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/-Python-333333?style=flat&logo=python" alt="Python" />
+        <img src="https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/-C++-333333?style=flat&logo=cplusplus" alt="C++" />
+        <img src="https://img.shields.io/badge/-C-333333?style=flat&logo=c" alt="C" />
+        <img src="https://img.shields.io/badge/-Go-333333?style=flat&logo=go" alt="Go" />
+        <img src="https://img.shields.io/badge/-Java-333333?style=flat&logo=openjdk" alt="Java" />
+        <img src="https://img.shields.io/badge/-SQL-333333?style=flat&logo=postgresql" alt="SQL" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>🌐 Frontend</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/-React-333333?style=flat&logo=react" alt="React" />
+        <img src="https://img.shields.io/badge/-React%20Native-333333?style=flat&logo=react" alt="React Native" />
+        <img src="https://img.shields.io/badge/-Next.js-333333?style=flat&logo=nextdotjs" alt="Next.js" />
+        <img src="https://img.shields.io/badge/-Vue.js-333333?style=flat&logo=vuedotjs" alt="Vue.js" />
+        <img src="https://img.shields.io/badge/-Tailwind%20CSS-333333?style=flat&logo=tailwindcss" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/-TanStack%20Query-333333?style=flat&logo=reactquery" alt="TanStack Query" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>⚙️ Backend</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/-FastAPI-333333?style=flat&logo=fastapi" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/-Flask-333333?style=flat&logo=flask" alt="Flask" />
+        <img src="https://img.shields.io/badge/-Django-333333?style=flat&logo=django" alt="Django" />
+        <img src="https://img.shields.io/badge/-Express.js-333333?style=flat&logo=express" alt="Express.js" />
+        <img src="https://img.shields.io/badge/-Node.js-333333?style=flat&logo=nodedotjs" alt="Node.js" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>🗄️ Databases</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql" alt="MySQL" />
+        <img src="https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/-DynamoDB-333333?style=flat&logo=amazondynamodb" alt="DynamoDB" />
+        <img src="https://img.shields.io/badge/-Firebase-333333?style=flat&logo=firebase" alt="Firebase" />
+        <img src="https://img.shields.io/badge/-Redis-333333?style=flat&logo=redis" alt="Redis" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>📊 Data/ML</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/-pandas-333333?style=flat&logo=pandas" alt="pandas" />
+        <img src="https://img.shields.io/badge/-NumPy-333333?style=flat&logo=numpy" alt="NumPy" />
+        <img src="https://img.shields.io/badge/-PyTorch-333333?style=flat&logo=pytorch" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/-TensorFlow-333333?style=flat&logo=tensorflow" alt="TensorFlow" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>🔧 Infrastructure</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/-Git-333333?style=flat&logo=git" alt="Git" />
+        <img src="https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker" alt="Docker" />
+        <img src="https://img.shields.io/badge/-Kubernetes-333333?style=flat&logo=kubernetes" alt="Kubernetes" />
+        <img src="https://img.shields.io/badge/-Linux-333333?style=flat&logo=linux" alt="Linux" />
+        <img src="https://img.shields.io/badge/-AWS-333333?style=flat&logo=amazonwebservices" alt="AWS" />
+        <img src="https://img.shields.io/badge/-GCP-333333?style=flat&logo=googlecloud" alt="GCP" />
+        <img src="https://img.shields.io/badge/-Terraform-333333?style=flat&logo=terraform" alt="Terraform" />
+        <img src="https://img.shields.io/badge/-Vault-333333?style=flat&logo=vault" alt="Vault" />
+        <img src="https://img.shields.io/badge/-Ansible-333333?style=flat&logo=ansible" alt="Ansible" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## ⭐️ Featured Projects
 
