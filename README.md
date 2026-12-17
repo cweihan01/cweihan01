@@ -18,15 +18,15 @@ Building practical software, reliable infrastructure, and tools to help people.
 
 ## 🧭 About Me
 
-I enjoy using code to build products for communities, create smoother user experiences, and reduce operational friction. My experience spans software engineering internships in full-stack product engineering and infrastructure automation. Beyond that, I've spearheaded nonprofit engineering projects, explored robotics sensor fusion, and facilitated C++ sessions as a Peer Learning Facilitator.
+I enjoy using code to build products for communities, create smoother user experiences, and reduce operational friction. My experience spans software engineering internships in full-stack product engineering, backend performance, and cloud/network infrastructure. On campus and in the community, I've spearheaded nonprofit engineering builds, worked on sensor fusion in robotics research, and led C++ learning sessions as a Peer Learning Facilitator.
 
 - 🎓 B.S. Computer Engineering (Data Science Engineering minor) at **UCLA** (expected June 2027)
-- 🔵 Previous Software Engineer Intern @ **Salesforce** (Terraform & HashiCorp Vault tooling in Go/Python)
+- ☁️ Previous Software Engineer Intern @ **Salesforce** (secrets management, Terraform/Vault tooling in Go/Python)
 - 🏥 Previous Software Engineer Intern @ **Commure** (EHR workflows, React/TypeScript, FastAPI & PostgreSQL)
 - 💻 Current Software Engineer @ **Develop for Good** (Firebase & React Native)
-- 🌱 Currently learning more about distributed systems and infrastructure
+- 🌱 Learning more about distributed systems and infrastructure
 - 📍 Los Angeles, CA
-- 📷 Outside of work, you'll catch me trying new coffee spots, picking up pastries, or playing Ultimate Frisbee!
+- ☕ Outside of work, you'll catch me trying new coffee spots, picking up pastries, or playing Ultimate Frisbee!
 
 ## 🛠 Tech Stack
 
